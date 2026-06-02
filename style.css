@@ -1,0 +1,127 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', sans-serif;
+    overflow: hidden;
+}
+
+.background-image img {
+    width: 100%;
+    margin-top: -50px;
+    position: relative;
+}
+
+
+.icons {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 45px;
+    position: absolute;
+    top: 70px;
+    left: 70px;
+}
+
+.icons div {
+    text-align: center;
+    padding: 10px 9px;
+    border-radius: 10px;
+    transition: 0.4s;
+}
+
+.icons div:hover {
+    scale: 1.07;
+}
+
+.icons div:hover {
+    background-color: rgba(128, 128, 128, 0.151);
+}
+
+.icons img {
+    width: 67px;
+}
+
+.icons h2 {
+    color: white;
+    font-size: 16px;
+    font-weight: 500;
+}
+
+a {
+    text-decoration: none;
+}
+
+/* TASKBAR */
+.taskbar {
+    position: absolute;
+    display: flex;
+    justify-content: space-between;
+    background-color: #232324;
+    bottom: 0px;
+    left: 0;
+    right: 0;
+    padding: 5px 0px;
+}
+
+.windows-icon {
+    width: 39px;
+    transition: 0.4s;
+    padding: 4px;
+    border-radius: 5px;
+}
+
+.windows-icon:hover {
+    background-color: #3a3a3bc7;
+}
+
+.taskbar-left {
+    display: flex;
+    margin-left: 40px;
+    align-items: center;
+    gap: 30px;
+}
+
+.search-bar {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    font-size: 25px;
+    font-weight: 600;
+    color: #a1a1a1;
+    background-color: #232324;
+    border: 1px solid #565657;
+    padding: 6px 10px;
+    border-radius: 5px;
+}
+
+.search-bar:hover {
+    background-color: #3a3a3bc7;
+}
+
+.search-bar input {
+    border: none;
+    background-color: transparent;
+    outline: none;
+}
+
+.taskbar-right {
+    display: flex;
+    gap: 6px;
+    font-size: 20px;
+    color: #d9d9dae3;
+    align-items: center;
+    margin-right: 40px;
+}
+
+
+.taskbar-right div {
+    padding: 5px 10px;
+    border-radius: 5px;
+}
+
+.taskbar-right div:hover {
+    background-color: #3a3a3bc7;
+}
