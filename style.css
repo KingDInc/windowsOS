@@ -59,7 +59,8 @@ a {
     position: absolute;
     display: flex;
     justify-content: space-between;
-    background-color: #232324;
+    background-color: #2323249d;
+    backdrop-filter: blur(10px);
     bottom: 0px;
     left: 0;
     right: 0;
@@ -91,14 +92,13 @@ a {
     font-size: 25px;
     font-weight: 600;
     color: #a1a1a1;
-    background-color: #232324;
     border: 1px solid #565657;
     padding: 6px 10px;
     border-radius: 5px;
 }
 
 .search-bar:hover {
-    background-color: #3a3a3bc7;
+    background-color: #3a3a3bab;
 }
 
 .search-bar input {
