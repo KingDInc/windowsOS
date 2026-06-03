@@ -125,3 +125,92 @@ a {
 .taskbar-right div:hover {
     background-color: #3a3a3bc7;
 }
+
+
+.mobile {
+    display: none;
+}
+
+
+/* MOBILE RESPONSIVENESS */
+@media (max-width:480px) {
+    .mobile {
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+        color: white;
+        text-align: center;
+        justify-content: center;
+        align-items: center;
+        padding: 0px 50px;
+        position: relative;
+        top: 330px;
+    }
+
+    .taskbar,
+    .icons,
+    .background-image {
+        display: none;
+    }
+
+    body {
+        background-color: black;
+    }
+
+    .mobile img {
+        width: 65px;
+    }
+
+    .mobile h2 {
+        font-size: 20px;
+        font-weight: 500;
+    }
+
+    .mobile p {
+        font-size: 14px;
+        font-weight: 500;
+        color: rgba(255, 255, 255, 0.644);
+    }
+}
+
+
+
+@media (min-width:481px) and (max-width:1549px) {
+    .mobile {
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+        color: white;
+        text-align: center;
+        justify-content: center;
+        align-items: center;
+        padding: 0px 50px;
+        position: relative;
+        top: 330px;
+    }
+
+    .taskbar,
+    .icons,
+    .background-image {
+        display: none;
+    }
+
+    body {
+        background-color: black;
+    }
+
+    .mobile img {
+        width: 65px;
+    }
+
+    .mobile h2 {
+        font-size: 20px;
+        font-weight: 500;
+    }
+
+    .mobile p {
+        font-size: 14px;
+        font-weight: 500;
+        color: rgba(255, 255, 255, 0.644);
+    }
+}
